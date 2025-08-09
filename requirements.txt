@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+pillow
+tensorflow-cpu
+python-multipart
+matplotlib
+streamlit
+requests
+
